@@ -1,5 +1,16 @@
 require('dotenv').config();
 
+if (process.env.NODE_ENV === 'production') {
+  const required = ['MONGODB_URI', 'CORS_ORIGIN', 'JWT_SECRET'];
+  const missing = required.filter((name) => !process.env[name]?.trim());
+  if (missing.length) {
+    throw new Error(`Missing required production environment variables: ${missing.join(', ')}`);
+  }
+  if (process.env.JWT_SECRET === 'smarterp-gym-erp-secret-key-change-in-prod') {
+    throw new Error('JWT_SECRET must be changed from the development default in production');
+  }
+}
+
 const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
   port: parseInt(process.env.PORT, 10) || 5000,
