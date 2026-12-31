@@ -108,7 +108,6 @@ ptPackageSchema.pre('save', async function (next) {
 });
 
 // Indexes
-ptPackageSchema.index({ packageCode: 1 });
 ptPackageSchema.index({ member: 1, status: 1 });
 ptPackageSchema.index({ trainer: 1, status: 1 });
 ptPackageSchema.index({ expiryDate: 1 });

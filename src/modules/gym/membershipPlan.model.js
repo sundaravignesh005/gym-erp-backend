@@ -72,7 +72,6 @@ membershipPlanSchema.virtual('durationInDays').get(function () {
   return 0;
 });
 
-membershipPlanSchema.index({ planCode: 1 });
 membershipPlanSchema.index({ isActive: 1 });
 
 // Auto-generate planCode before saving

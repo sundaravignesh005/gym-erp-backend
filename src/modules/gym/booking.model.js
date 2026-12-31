@@ -90,7 +90,6 @@ bookingSchema.pre('save', async function (next) {
 });
 
 // Indexes
-bookingSchema.index({ bookingCode: 1 });
 bookingSchema.index({ member: 1, date: -1 });
 bookingSchema.index({ trainer: 1, date: -1 });
 bookingSchema.index({ status: 1 });

@@ -114,7 +114,6 @@ exerciseSchema.pre('save', async function (next) {
 });
 
 // Indexes
-exerciseSchema.index({ exerciseCode: 1 });
 exerciseSchema.index({ category: 1 });
 exerciseSchema.index({ difficulty: 1 });
 exerciseSchema.index({ targetMuscles: 1 });

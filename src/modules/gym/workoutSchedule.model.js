@@ -108,7 +108,6 @@ workoutScheduleSchema.pre('save', async function (next) {
 });
 
 // Indexes
-workoutScheduleSchema.index({ scheduleCode: 1 });
 workoutScheduleSchema.index({ member: 1, scheduledDate: -1 });
 workoutScheduleSchema.index({ trainer: 1, scheduledDate: -1 });
 workoutScheduleSchema.index({ workoutPlan: 1 });

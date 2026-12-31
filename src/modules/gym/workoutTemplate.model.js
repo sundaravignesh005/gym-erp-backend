@@ -120,7 +120,6 @@ workoutTemplateSchema.pre('save', async function (next) {
 });
 
 // Indexes
-workoutTemplateSchema.index({ templateCode: 1 });
 workoutTemplateSchema.index({ category: 1 });
 workoutTemplateSchema.index({ difficulty: 1 });
 workoutTemplateSchema.index({ createdBy: 1 });

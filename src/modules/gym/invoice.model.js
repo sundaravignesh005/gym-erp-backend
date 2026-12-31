@@ -175,7 +175,6 @@ invoiceSchema.pre('save', async function (next) {
 });
 
 // Indexes
-invoiceSchema.index({ invoiceNumber: 1 });
 invoiceSchema.index({ member: 1, invoiceDate: -1 });
 invoiceSchema.index({ status: 1 });
 invoiceSchema.index({ dueDate: 1 });

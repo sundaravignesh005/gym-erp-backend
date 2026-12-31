@@ -108,7 +108,6 @@ workoutSessionSchema.pre('save', async function (next) {
 });
 
 // Indexes
-workoutSessionSchema.index({ sessionCode: 1 });
 workoutSessionSchema.index({ member: 1, date: -1 });
 workoutSessionSchema.index({ trainer: 1, date: -1 });
 workoutSessionSchema.index({ date: -1 });

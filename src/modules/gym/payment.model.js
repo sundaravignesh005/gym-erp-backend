@@ -89,7 +89,6 @@ paymentSchema.pre('save', async function (next) {
   next();
 });
 
-paymentSchema.index({ paymentNumber: 1 });
 paymentSchema.index({ member: 1 });
 paymentSchema.index({ membership: 1 });
 paymentSchema.index({ paymentDate: -1 });

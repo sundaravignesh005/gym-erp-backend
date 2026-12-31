@@ -176,7 +176,6 @@ trainerSchema.virtual('currentMemberCount', {
   count: true,
 });
 
-trainerSchema.index({ trainerCode: 1 });
 trainerSchema.index({ status: 1 });
 
 trainerSchema.set('toJSON', { virtuals: true });

@@ -106,8 +106,6 @@ staffSchema.virtual('fullName').get(function () {
   return `${this.firstName} ${this.lastName}`;
 });
 
-staffSchema.index({ employeeCode: 1 });
-staffSchema.index({ email: 1 });
 staffSchema.index({ employmentStatus: 1 });
 staffSchema.index({ department: 1 });
 

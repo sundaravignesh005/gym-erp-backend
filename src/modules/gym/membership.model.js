@@ -118,7 +118,6 @@ membershipSchema.virtual('isExpired').get(function () {
   return new Date() > new Date(this.endDate);
 });
 
-membershipSchema.index({ membershipNumber: 1 });
 membershipSchema.index({ member: 1 });
 membershipSchema.index({ status: 1 });
 membershipSchema.index({ endDate: 1 });

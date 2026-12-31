@@ -258,8 +258,6 @@ memberSchema.virtual('fullName').get(function () {
 });
 
 // Indexes
-memberSchema.index({ memberCode: 1 });
-memberSchema.index({ email: 1 });
 memberSchema.index({ phone: 1 });
 memberSchema.index({ status: 1 });
 memberSchema.index({ joiningDate: -1 });

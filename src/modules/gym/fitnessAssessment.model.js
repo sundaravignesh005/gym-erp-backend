@@ -93,7 +93,6 @@ fitnessAssessmentSchema.pre('save', async function (next) {
 });
 
 // Indexes
-fitnessAssessmentSchema.index({ assessmentCode: 1 });
 fitnessAssessmentSchema.index({ member: 1, date: -1 });
 fitnessAssessmentSchema.index({ trainer: 1, date: -1 });
 fitnessAssessmentSchema.index({ type: 1 });

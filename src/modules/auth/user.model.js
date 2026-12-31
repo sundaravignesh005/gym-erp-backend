@@ -93,7 +93,6 @@ userSchema.statics.hashPassword = async function (plainPassword) {
   return bcrypt.hash(plainPassword, salt);
 };
 
-userSchema.index({ email: 1 });
 userSchema.index({ role: 1, status: 1 });
 userSchema.index({ linkedMember: 1 });
 userSchema.index({ linkedTrainer: 1 });

@@ -67,7 +67,6 @@ equipmentSchema.pre('save', async function (next) {
   next();
 });
 
-equipmentSchema.index({ equipmentCode: 1 });
 equipmentSchema.index({ category: 1 });
 equipmentSchema.index({ condition: 1 });
 

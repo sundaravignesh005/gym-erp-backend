@@ -78,7 +78,6 @@ workoutPlanSchema.pre('save', async function (next) {
   next();
 });
 
-workoutPlanSchema.index({ planCode: 1 });
 workoutPlanSchema.index({ member: 1 });
 workoutPlanSchema.index({ trainer: 1 });
 workoutPlanSchema.index({ status: 1 });
