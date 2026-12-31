@@ -16,6 +16,14 @@ app.use(express.json({ limit: '10mb' })); // Increased for import data
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 app.use(morgan(env.nodeEnv === 'production' ? 'combined' : 'dev'));
 
+app.get('/', (req, res) => {
+  res.json({
+    success: true,
+    message: 'Gym ERP Backend is running successfully',
+    status: 'healthy',
+  });
+});
+
 app.use(env.apiPrefix, routes);
 
 app.use(notFound);
